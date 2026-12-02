@@ -112,6 +112,8 @@ We need to use the url http://localhost:11434/api/generate to interact with the 
 We need to convert the image to Base64 to send it to the server using json.
 
 For this conversion I used https://base64.guru/converter/encode/image[Base64 Guru] and copy paste the result in the json.
+A reader, Peter, also built https://aarrange.com/image-to-base64[Image to Base64], which converts the image in your browser without uploading it.
+For *Ollama*, copy the plain Base64 from its editor (standard Base64, on one line), not the data URI.
 
 Be careful, the `images` field expects the raw Base64 string only. If your converter gives you a data URI, remove the `data:image/jpeg;base64,` prefix before sending the request, otherwise *Ollama* answers with an HTTP 400 and `illegal base64 data at input byte 4`.
 
