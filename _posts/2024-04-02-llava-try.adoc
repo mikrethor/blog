@@ -18,7 +18,7 @@ But in this post, we will see how to work with the *Ollama* and https://llava-vl
 
 == 2. Install Llava on Ollama
 
-To add *Llava* to *Ollama* you ne to install the *Llava* through the command line.
+To add *Llava* to *Ollama* you need to install the *Llava* through the command line.
 
 [source, bash]
 ----
@@ -109,9 +109,11 @@ We need to use the url http://localhost:11434/api/generate to interact with the 
     "images": ["content of the file in Base 64"]}
 ----
 
-We need to convert the image in Base64 to sent it to the server using json.
+We need to convert the image to Base64 to send it to the server using json.
 
 For this conversion I used https://base64.guru/converter/encode/image[Base64 Guru] and copy paste the result in the json.
+
+NOTE: The `images` field expects the raw Base64 string only. If your converter gives you a data URI, remove the `data:image/jpeg;base64,` prefix before sending the request.
 
 And this is the result I got :
 
