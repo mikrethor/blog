@@ -113,7 +113,7 @@ We need to convert the image to Base64 to send it to the server using json.
 
 For this conversion I used https://base64.guru/converter/encode/image[Base64 Guru] and copy paste the result in the json.
 
-NOTE: The `images` field expects the raw Base64 string only. If your converter gives you a data URI, remove the `data:image/jpeg;base64,` prefix before sending the request, otherwise *Ollama* answers with an HTTP 400 and `illegal base64 data at input byte 4`.
+Be careful, the `images` field expects the raw Base64 string only. If your converter gives you a data URI, remove the `data:image/jpeg;base64,` prefix before sending the request, otherwise *Ollama* answers with an HTTP 400 and `illegal base64 data at input byte 4`.
 
 You can also do the conversion locally without any website:
 
