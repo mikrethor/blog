@@ -12,7 +12,7 @@ url:                "https://www.xavierbouclet.com"
 github_username:    mikrethor
 bluesky_username:   xavierbouclet.bsky.social
 youtube_url:        https://www.youtube.com/@xavierbouclet
-linkedin_username: 🇨🇦-xavier-bouclet-667b0431/
+linkedin_username: xavier-bouclet/
 
 # Comments (https://giscus.app). They show up once category_id is set.
 giscus:
@@ -26,7 +26,7 @@ social:
   name: Xavier Bouclet
   links:
     - https://github.com/mikrethor
-    - https://www.linkedin.com/in/🇨🇦-xavier-bouclet-667b0431/
+    - https://www.linkedin.com/in/xavier-bouclet/
     - https://bsky.app/profile/xavierbouclet.bsky.social
     - https://www.youtube.com/@xavierbouclet
 
